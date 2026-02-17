@@ -1,0 +1,38 @@
+
+.card {
+    border-top: 6px solid #20ccee;
+    border-radius: 12px;
+}
+
+#resultText {
+    color: hsl(215, 90%, 26%);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.btn-primary {
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(13, 110, 253, 0.3);
+}
+
+.Form {
+    margin-top: 20px; 
+    background-color: #20ccee;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
